@@ -1,0 +1,7 @@
+t6 = 4 * i
+x = a[t6]
+t8 = 4 * j
+t9 = a[t8]
+a[t7] = t9
+a[t10] = x
+goto B2

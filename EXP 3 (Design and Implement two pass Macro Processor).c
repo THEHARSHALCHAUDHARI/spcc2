@@ -30,7 +30,7 @@ void pass1()
 
     int in_macro = 0;
 
-    fp = fopen("input.txt","r");
+    fp = fopen("input3.txt","r");
     inter = fopen("intermediate.txt","w");
 
     if(fp == NULL)
@@ -177,7 +177,7 @@ int main()
     return 0;
 }
 
-INPUT.TXT:
+INPUT3.TXT:
 
 MACRO
 INCR X Y

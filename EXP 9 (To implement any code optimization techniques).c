@@ -21,8 +21,8 @@ int main()
     char line[100], rhs[50];
     int i, j;
 
-    fp1 = fopen("input.txt", "r");
-    fp2 = fopen("output.txt", "w");
+    fp1 = fopen("input9.txt", "r");
+    fp2 = fopen("output9.txt", "w");
 
     if(fp1 == NULL || fp2 == NULL)
     {
@@ -75,7 +75,7 @@ int main()
     return 0;
 }
 
-INPUT.TXT :
+INPUT9.TXT :
 
 t6 = 4 * i
 x = a[t6]

@@ -14,10 +14,10 @@ int main()
 
     clrscr();
 
-    fp1 = fopen("OUT.DAT","r");      // Intermediate file
-    fp2 = fopen("SYMTAB.DAT","r");   // Symbol table
-    fp3 = fopen("OPTAB.DAT","r");    // Opcode table
-    fp4 = fopen("OBJCODE.DAT","w");  // Output object code
+    fp1 = fopen("OUT2.DAT","r");      // Intermediate file
+    fp2 = fopen("SYMTAB2.DAT","r");   // Symbol table
+    fp3 = fopen("OPTAB2.DAT","r");    // Opcode table
+    fp4 = fopen("OBJCODE2.DAT","w");  // Output object code
 
     if(fp1 == NULL || fp2 == NULL || fp3 == NULL)
     {
@@ -67,7 +67,7 @@ int main()
     return 0;
 }
 
-OUT.DAT:
+OUT2.DAT:
 
 2000 ** LDA FIVE
 2003 ** STA ALPHA
@@ -78,14 +78,14 @@ OUT.DAT:
 2018 CHARZ BYTE C'Z'
 2019 C1 RESB 1
 
-SYMTAB.DAT:
+SYMTAB2.DAT:
 
 ALPHA 2012
 FIVE 2015
 CHARZ 2018
 C1 2019
 
-OPTAB.DAT:
+OPTAB2.DAT:
 
 LDA 00
 STA 23

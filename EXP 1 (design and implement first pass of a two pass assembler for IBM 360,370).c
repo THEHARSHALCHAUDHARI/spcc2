@@ -12,9 +12,9 @@ int main()
     char label[20], opcode[20], operand[50];
     char optab_code[20];
 
-    f1 = fopen("input.txt", "r");
-    f2 = fopen("optab.txt", "r");
-    f3 = fopen("symtab.txt", "w");
+    f1 = fopen("input1.txt", "r");
+    f2 = fopen("optab2.txt", "r");
+    f3 = fopen("symtab3.txt", "w");
 
     if(f1 == NULL || f2 == NULL || f3 == NULL)
     {
@@ -113,7 +113,7 @@ int main()
     return 0;
 }
 
-INPUT.txt:
+INPUT1.txt:
 
 COPY START 1000
 - LDA ALPHA
@@ -126,7 +126,7 @@ TWO WORD 5
 BETA RESW 1
 - END X
 
-OPTAB.txt:
+OPTAB1.txt:
 
 LDA 00
 STA 23
